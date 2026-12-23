@@ -35,11 +35,3 @@ order-delay-decision-tree/
 ├── order_delay_decision_tree.ipynb
 └── README.md
 ```
-
----
-
-## Автор
-
-| Имя | GitHub | Почта |
-| :--- | :--- | :--- |
-| **Малахов Александр Александрович** | [@MrSashaassasin](https://github.com/MrSashaassasin) | mrsashaassasin9@gmail.com |
